@@ -17,7 +17,7 @@
             <div class="col-lg-6">
               <a href="tel:+18664206110" class="hero-badge">
                 <span class="badge-new">Bundle TV</span>
-                New TV &amp; Internet Service · Call +1 (866) 420-6110
+                 Call +1 (866) 420-6110
                 <i class="bi bi-telephone-fill"></i>
               </a>
 
@@ -97,15 +97,7 @@
                   </div>
                 </div>
 
-                <!-- Floating cards -->
-                <div class="float-card float-growth">
-                  <span class="float-icon green"><i class="bi bi-check2-circle"></i></span>
-                  <div><small>Assistance Fee</small><strong>$0.00</strong></div>
-                </div>
-                <div class="float-card float-task">
-                  <span class="float-icon blue"><i class="bi bi-telephone-inbound-fill"></i></span>
-                  <div><small>Quick Setup</small><strong>One-Call Order</strong></div>
-                </div>
+                
 
               </div>
             </div>
@@ -247,18 +239,7 @@
                   </ul>
                 </div>
 
-                <div class="float-card about-score">
-                  <svg class="ring" viewBox="0 0 80 80" aria-hidden="true">
-                    <circle cx="40" cy="40" r="34" fill="none" stroke="#e6e8fb" stroke-width="8" />
-                    <circle cx="40" cy="40" r="34" fill="none" stroke="var(--primary)" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="4.3" transform="rotate(-90 40 40)" />
-                  </svg>
-                  <!-- <div><strong>$0 Fee</strong><small>No assistance charge</small></div> -->
-                </div>
-
-                <div class="about-since" aria-hidden="true">
-                  <strong>1</strong>
-                  <span>simple call<br>to compare</span>
-                </div>
+               
               </div>
             </div>
 
@@ -322,7 +303,6 @@
 
             <div class="col-lg-4 col-md-6">
               <div class="step">
-                <span class="step-no">1</span>
                 <div class="step-card">
                   <div class="step-visual" aria-hidden="true">
                     <span class="mock-line"></span>
@@ -337,7 +317,6 @@
 
             <div class="col-lg-4 col-md-6">
               <div class="step">
-                <span class="step-no">2</span>
                 <div class="step-card">
                   <div class="step-visual step-apps" aria-hidden="true">
                     <span><i class="bi bi-tv-fill"></i></span>
@@ -354,7 +333,6 @@
 
             <div class="col-lg-4 col-md-12">
               <div class="step">
-                <span class="step-no">3</span>
                 <div class="step-card">
                   <div class="step-visual step-growth" aria-hidden="true">
                     <span class="growth-chip"><i class="bi bi-calendar-check-fill"></i>Install Scheduled</span>
