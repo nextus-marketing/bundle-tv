@@ -181,10 +181,57 @@
       </div>
     </footer>
 
+    <!-- Floating Call Button -->
+    <a href="tel:+18664206110" class="floating-call-btn" aria-label="Call +1 (866) 420-6110" title="Call +1 (866) 420-6110">
+      <i class="bi bi-telephone-fill"></i>
+    </a>
+
+    <!-- 5-Second Call Popup -->
+    <div class="modal fade" id="callPopupModal" tabindex="-1" aria-labelledby="callPopupTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content call-popup-card">
+          <button type="button" class="btn-close call-popup-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          <a href="tel:+18664206110" class="call-popup-link">
+            <div class="call-popup-body text-center">
+              <div class="call-popup-logo">
+                <svg class="brand-mark" viewBox="0 0 60 60" aria-hidden="true">
+                  <circle cx="30" cy="30" r="30" fill="var(--primary)" />
+                  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+                    <path d="M-4 20 Q15 8 30 20 T64 20" />
+                    <path d="M-4 32 Q15 20 30 32 T64 32" />
+                    <path d="M-4 44 Q15 32 30 44 T64 44" />
+                  </g>
+                </svg>
+                <span class="brand-text">Bundle TV</span>
+              </div>
+              <h3 class="call-popup-title" id="callPopupTitle">Need TV or Internet Service?</h3>
+              <p class="call-popup-text">
+                Speak with a real person to compare satellite TV packages, internet plans, and bundles available at your address.
+              </p>
+              <span class="btn btn-cta call-popup-btn">
+                <i class="bi bi-telephone-fill me-2"></i>Call +1 (866) 420-6110
+              </span>
+              <div class="call-popup-note">No charge to call · No assistance fee</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Scripts -->
     <script src="/frontend/assets/js/jquery-3.7.1.min.js"></script>
     <script src="/frontend/assets/js/bootstrap.bundle.min.js"></script>
     <script src="/frontend/assets/js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var modalEl = document.getElementById('callPopupModal');
+        if (!modalEl || typeof bootstrap === 'undefined') return;
+        var callModal = new bootstrap.Modal(modalEl);
+        setTimeout(function () {
+          callModal.show();
+        }, 5000);
+      });
+    </script>
     @stack('scripts')
 </body>
 </html>

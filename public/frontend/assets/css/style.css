@@ -5454,4 +5454,273 @@
  .price-featured .price-features li.is-ai-credit i {
      color: #fff;
 }
+
+/* =========================================================
+   MOBILE & COMPACT PHONE (< 576px & <= 400px) FIXES
+   ========================================================= */
+@media (max-width: 575.98px) {
+     html,
+     body {
+          overflow-x: clip;
+     }
+     .btn-cta,
+     .btn-outline-cta {
+          padding: 12px 22px;
+          font-size: 15px;
+          line-height: 1.3;
+          white-space: nowrap;
+          max-width: 100%;
+     }
+     .btn-cta i,
+     .btn-outline-cta i {
+          font-size: 14px;
+     }
+     .header-actions .btn-cta {
+          padding: 11px 20px;
+          font-size: 14.5px;
+     }
+     .hero {
+          padding: 64px 0 72px;
+     }
+     .hero-buttons {
+          gap: 12px 16px;
+          margin-bottom: 32px;
+     }
+     .process-cta span {
+          display: block;
+          margin-top: 10px;
+          font-size: 13.5px;
+     }
+}
+
+@media (max-width: 400px) {
+     .container {
+          padding-left: 16px;
+          padding-right: 16px;
+     }
+     .topbar {
+          padding: 8px 0;
+          font-size: 12.5px;
+     }
+     .navbar-brand .brand-mark {
+          width: 34px;
+          height: 34px;
+     }
+     .navbar-brand .brand-text {
+          font-size: 20px;
+     }
+     .btn-cta,
+     .btn-outline-cta {
+          padding: 11px 18px;
+          font-size: 14px;
+          white-space: nowrap;
+     }
+     .btn-cta i,
+     .btn-outline-cta i {
+          font-size: 13.5px;
+          margin-left: 4px;
+     }
+     .header-actions .btn-cta {
+          width: 100%;
+          text-align: center;
+          padding: 11px 16px;
+          font-size: 14px;
+     }
+     .mock-btn {
+          font-size: 12.5px;
+          padding: 8px 14px;
+          white-space: nowrap;
+     }
+     .hero {
+          padding: 48px 0 56px;
+     }
+     .hero-badge {
+          font-size: 13px;
+          padding: 5px 14px 5px 5px;
+          gap: 8px;
+          margin-bottom: 20px;
+          max-width: 100%;
+          white-space: nowrap;
+     }
+     .badge-new {
+          font-size: 11.5px;
+          padding: 3px 10px;
+     }
+     .hero-title {
+          font-size: 30px;
+          line-height: 1.18;
+          letter-spacing: -0.8px;
+          margin-bottom: 16px;
+     }
+     .hero-text {
+          font-size: 15px;
+          line-height: 1.65;
+          margin-bottom: 24px;
+     }
+     .hero-buttons {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 12px;
+     }
+     .section-title,
+     .fc-title {
+          font-size: 26px;
+          letter-spacing: -0.5px;
+     }
+     .section-text,
+     .fc-text {
+          font-size: 15px;
+     }
+     .step-card,
+     .feature-card,
+     .trust-card {
+          padding: 22px 18px;
+          border-radius: 20px;
+     }
+     .about-actions,
+     .fc-actions {
+          gap: 12px 16px;
+     }
+     .faq-q {
+          padding: 14px;
+          gap: 10px;
+     }
+     .faq-q-text {
+          font-size: 14.5px;
+     }
+     .faq-a {
+          padding: 0 14px 16px 38px;
+          font-size: 14px;
+     }
+     .final-cta {
+          padding: 56px 0;
+     }
+     .site-footer {
+          padding: 56px 0 0;
+     }
+}
+
+/* =========================================================
+   FLOATING CALL BUTTON & 5-SECOND CALL POPUP
+   ========================================================= */
+.floating-call-btn {
+     position: fixed;
+     right: 22px;
+     bottom: 24px;
+     z-index: 1040;
+     width: 56px;
+     height: 56px;
+     border-radius: 50%;
+     background: var(--primary);
+     color: #fff;
+     display: inline-flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 22px;
+     box-shadow: 0 12px 28px rgba(45, 60, 245, .36);
+     transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+     animation: callPulse 2.4s infinite;
+}
+.floating-call-btn:hover {
+     background: var(--primary-dark);
+     color: #fff;
+     transform: translateY(-3px) scale(1.04);
+}
+@keyframes callPulse {
+     0% {
+          box-shadow: 0 0 0 0 rgba(45, 60, 245, .45), 0 12px 28px rgba(45, 60, 245, .36);
+     }
+     70% {
+          box-shadow: 0 0 0 14px rgba(45, 60, 245, 0), 0 12px 28px rgba(45, 60, 245, .36);
+     }
+     100% {
+          box-shadow: 0 0 0 0 rgba(45, 60, 245, 0), 0 12px 28px rgba(45, 60, 245, .36);
+     }
+}
+.call-popup-card {
+     position: relative;
+     border: 1px solid #eceefb;
+     border-radius: 24px;
+     padding: 0;
+     overflow: hidden;
+     box-shadow: 0 28px 60px rgba(17, 17, 18, .18);
+}
+.call-popup-link {
+     display: block;
+     padding: 36px 30px 32px;
+     text-decoration: none;
+     color: inherit;
+     cursor: pointer;
+}
+.call-popup-link:hover .call-popup-btn {
+     background: var(--primary-dark);
+     border-color: var(--primary-dark);
+}
+.call-popup-close {
+     position: absolute;
+     top: 16px;
+     right: 16px;
+     z-index: 2;
+}
+.call-popup-logo {
+     display: inline-flex;
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 18px;
+}
+.call-popup-logo .brand-mark {
+     width: 40px;
+     height: 40px;
+}
+.call-popup-logo .brand-text {
+     font-size: 22px;
+     font-weight: 700;
+     color: var(--heading);
+}
+.call-popup-title {
+     font-size: 24px;
+     font-weight: 700;
+     color: var(--heading);
+     margin-bottom: 10px;
+}
+.call-popup-text {
+     font-size: 15.5px;
+     line-height: 1.7;
+     color: var(--text);
+     margin-bottom: 24px;
+}
+.call-popup-btn {
+     width: 100%;
+     max-width: 310px;
+}
+.call-popup-note {
+     margin-top: 14px;
+     font-size: 13px;
+     color: var(--text);
+}
+@media (max-width: 575.98px) {
+     .floating-call-btn {
+          right: 16px;
+          bottom: 18px;
+          width: 50px;
+          height: 50px;
+          font-size: 20px;
+     }
+     .call-popup-card {
+          margin: 0 12px;
+          border-radius: 20px;
+     }
+     .call-popup-link {
+          padding: 30px 20px 26px;
+     }
+     .call-popup-title {
+          font-size: 20px;
+     }
+     .call-popup-text {
+          font-size: 14.5px;
+          margin-bottom: 20px;
+     }
+}
+
+
  
