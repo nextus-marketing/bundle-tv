@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from rxdtheme.com/html/tf/nexivo-demo/faq.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 16 Dec 2026 15:45:27 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ - Nexivo</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3 + Bootstrap Icons -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Magnific Popup (video popup) -->
+  <link href="assets/css/magnific-popup.min.css" rel="stylesheet">
+  <!-- Theme CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="topbar">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between">
+        <ul class="topbar-info list-unstyled mb-0 d-none d-md-flex">
+          <li><a href="mailto:info@example.com"><i class="bi bi-envelope-fill"></i>info@example.com</a></li>
+          <li><span><i class="bi bi-geo-alt-fill"></i>629 Elgin St. Celina, 2202</span></li>
+          <li><a href="tel:+18881234567894"><i class="bi bi-telephone"></i>(888) 123 456 7894</a></li>
+        </ul>
+        <ul class="topbar-info list-unstyled mb-0 d-md-none">
+          <li><a href="mailto:info@example.com"><i class="bi bi-envelope-fill"></i>info@example.com</a></li>
+        </ul>
+        <ul class="topbar-social list-unstyled mb-0">
+          <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+          <li><a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a></li>
+          <li><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+          <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== STICKY HEADER / NAVBAR ========== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+          <svg class="brand-mark" viewBox="0 0 60 60" aria-hidden="true">
+            <defs><clipPath id="c"><circle cx="30" cy="30" r="30"/></clipPath></defs>
+            <circle cx="30" cy="30" r="30" fill="var(--primary)"/>
+            <g clip-path="url(#c)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+              <path d="M-4 20 Q15 8 30 20 T64 20"/>
+              <path d="M-4 32 Q15 20 30 32 T64 32"/>
+              <path d="M-4 44 Q15 32 30 44 T64 44"/>
+            </g>
+          </svg>
+          <span class="brand-text">Nexivo</span>
+        </a>
+
+        <!-- Mobile toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <!-- Menu -->
+          <ul class="navbar-nav mx-lg-auto">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html">Home One</a></li>
+                <li><a class="dropdown-item" href="index2.html">Home Two Dark</a></li>
+                <li><a class="dropdown-item" href="index3.html">Home Three AI</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#projects">Work</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#blog">Blog</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="pricing.html">Pricing</a></li>
+                <li><a class="dropdown-item" href="faq.html">FAQ</a></li>
+                <li><a class="dropdown-item" href="blog-details.html">Blog Details</a></li>
+                <li><a class="dropdown-item" href="404.html">404 Error Page</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+          </ul>
+
+          <!-- Right side: search + CTA -->
+          <div class="header-actions d-flex align-items-center">
+            <button class="search-btn" id="searchToggle" type="button" aria-label="Open search">
+              <i class="bi bi-search"></i>
+            </button>
+            <a href="pricing.html" class="btn btn-cta">Get Started <i class="bi bi-arrow-up-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Search box -->
+    <div class="search-panel" id="searchPanel">
+      <div class="container">
+        <form class="search-form" action="#" role="search">
+          <input type="search" class="form-control" placeholder="Type and press enter..." aria-label="Search">
+          <button type="submit" class="btn btn-cta"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+  <!-- ========== BREADCRUMB ========== -->
+  <section class="page-breadcrumb">
+    <span class="pb-glow pb-glow-1" aria-hidden="true"></span>
+    <span class="pb-glow pb-glow-2" aria-hidden="true"></span>
+    <div class="container">
+      <span class="section-badge pb-kicker">FAQ</span>
+      <h1 class="pb-title">Frequently Asked Questions</h1>
+      <nav class="pb-trail" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="bi bi-chevron-right"></i>
+        <span class="pb-current">FAQ</span>
+      </nav>
+    </div>
+  </section>
+
+    <section class="faq" id="faq">
+      <div class="container">
+
+        <div class="section-head text-center">
+          <span class="section-badge">FAQ</span>
+          <h2 class="section-title"><span class="title-accent">Answers</span> before you even ask</h2>
+          <p class="section-text">Still curious about something? These are the questions we hear most often.</p>
+        </div>
+
+        <div class="row g-4">
+
+          <!-- Column 1 -->
+          <div class="col-lg-6">
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <span class="faq-no">01</span>
+                <span class="faq-q-text">Do I need a credit card to start the free trial?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq1">
+                <div class="faq-a">No. You get full access to every feature for 14 days, no card required. We only ask for billing details if you decide to continue on a paid plan.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <span class="faq-no">02</span>
+                <span class="faq-q-text">Can I switch plans or cancel at any time?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq2">
+                <div class="faq-a">Yes. Upgrade, downgrade, or cancel whenever you like from your account settings. Changes take effect on your next billing cycle, and there are no cancellation fees.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <span class="faq-no">03</span>
+                <span class="faq-q-text">How long does onboarding actually take?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq3">
+                <div class="faq-a">Most teams are fully set up in under ten minutes using our guided setup. If you are migrating from spreadsheets or another tool, our support team can help you import everything for free.</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Column 2 -->
+          <div class="col-lg-6">
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                <span class="faq-no">04</span>
+                <span class="faq-q-text">Is my data secure with Nexivo?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq4">
+                <div class="faq-a">Yes. All data is encrypted at rest and in transit with AES-256, and Growth and Enterprise plans include SSO, 2FA, and full audit logs for every action taken in your workspace.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                <span class="faq-no">05</span>
+                <span class="faq-q-text">Does Nexivo connect with the tools we already use?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq5">
+                <div class="faq-a">We support 120+ integrations out of the box, including Slack, Google Workspace, Stripe, and GitHub, plus an open REST API and webhooks for anything custom.</div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-q collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                <span class="faq-no">06</span>
+                <span class="faq-q-text">What kind of support is included?</span>
+                <span class="faq-icon"><i class="bi bi-plus"></i></span>
+              </button>
+              <div class="collapse" id="faq6">
+                <div class="faq-a">Every plan includes live chat and email support with an average reply time under five minutes. Growth and Enterprise plans add a priority queue and a dedicated onboarding specialist.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <p class="faq-footnote text-center">Still have a question? <a href="contact.html">Reach out to our team</a>, we reply fast.</p>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <span class="fc-glow fc-glow-1" aria-hidden="true"></span>
+      <span class="fc-glow fc-glow-2" aria-hidden="true"></span>
+      <div class="container text-center position-relative">
+        <span class="section-badge fc-badge">Start today</span>
+        <h2 class="fc-title">Ready to get started?</h2>
+        <p class="fc-text">Join 12,000+ teams already running on Nexivo. Free for 14 days, no credit card required.</p>
+        <div class="fc-actions">
+          <a href="#" class="btn btn-cta fc-btn">Start Free Trial <i class="bi bi-arrow-up-right"></i></a>
+          <a href="contact.html" class="fc-link">Talk to Sales <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+
+        <div class="col-lg-4 col-md-6">
+          <a href="index.html" class="footer-brand">
+            <svg viewBox="0 0 60 60" aria-hidden="true">
+              <circle cx="30" cy="30" r="30" fill="var(--primary)"/>
+              <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round">
+                <path d="M-4 20 Q15 8 30 20 T64 20"/>
+                <path d="M-4 32 Q15 20 30 32 T64 32"/>
+                <path d="M-4 44 Q15 32 30 44 T64 44"/>
+              </g>
+            </svg>
+            <span>Nexivo</span>
+          </a>
+          <p class="footer-about">The all-in-one workspace for automation, reporting, and teams that would rather build than juggle tools.</p>
+          <ul class="footer-social list-unstyled">
+            <li><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+            <li><a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></li>
+            <li><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="footer-title">Product</h6>
+          <ul class="footer-links list-unstyled">
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="index.html#integrations">Integrations</a></li>
+            <li><a href="index.html#app">Mobile app</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="footer-title">Company</h6>
+          <ul class="footer-links list-unstyled">
+            <li><a href="about.html">About us</a></li>
+            <li><a href="team.html">Our team</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="footer-title">Support</h6>
+          <ul class="footer-links list-unstyled">
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+            <li><a href="#">Help center</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="footer-title">Legal</h6>
+          <ul class="footer-links list-unstyled">
+            <li><a href="#">Privacy policy</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Cookie policy</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footerYear">2026</span> Nexivo. All rights reserved.</span>
+        <span>Made with <i class="bi bi-heart-fill"></i> for teams who like things simple.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== CHATBOT WIDGET ========== -->
+  <div class="chatbot" id="chatbotWidget">
+    <div class="chatbot-panel" id="chatbotPanel">
+      <div class="chatbot-header">
+        <span class="chatbot-avatar"><i class="bi bi-robot"></i></span>
+        <div class="chatbot-header-info">
+          <strong>Nexivo Assistant</strong>
+          <small><span class="chatbot-dot"></span>Online now</small>
+        </div>
+        <button type="button" class="chatbot-close" id="chatbotClose" aria-label="Close chat"><i class="bi bi-x-lg"></i></button>
+      </div>
+
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chatbot-msg bot">
+          <span class="chatbot-msg-avatar"><i class="bi bi-robot"></i></span>
+          <div class="chatbot-bubble">Hi there! 👋 I'm the Nexivo assistant. Ask me about pricing, features, or how to start your free trial.</div>
+        </div>
+      </div>
+
+      <form class="chatbot-input" id="chatbotForm">
+        <input type="text" id="chatbotInput" placeholder="Type your message..." autocomplete="off" required>
+        <button type="submit" aria-label="Send message"><i class="bi bi-send-fill"></i></button>
+      </form>
+    </div>
+
+    <button type="button" class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+      <i class="bi bi-chat-dots-fill chatbot-icon-open"></i>
+      <i class="bi bi-x-lg chatbot-icon-close"></i>
+      <span class="chatbot-ping"></span>
+    </button>
+  </div>
+
+  <!-- jQuery Scripts -->
+  <script src="assets/js/jquery-3.7.1.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/jquery.magnific-popup.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+<!-- Mirrored from rxdtheme.com/html/tf/nexivo-demo/faq.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 16 Dec 2026 15:45:27 GMT -->
+</html>
