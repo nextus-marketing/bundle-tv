@@ -126,7 +126,7 @@
               <span>Bundle TV</span>
             </a>
             <p class="footer-about">
-              Bundle TV (bundletv.org) is an authorized retailer of satellite TV and internet service. Compare packages available at your address and order new service in one call.
+              Bundle TV is an authorized retailer of satellite TV and internet service. Compare packages available at your address and order new service in one call.
             </p>
             <div class="d-flex flex-wrap gap-3 align-items-center mt-3">
               <a href="tel:+18664206110" class="btn btn-cta btn-sm">
@@ -175,7 +175,7 @@
         </div>
 
         <div class="footer-bottom">
-          <span>&copy; {{ date('Y') }} Bundle TV (bundletv.org). All rights reserved.</span>
+          <span>&copy; {{ date('Y') }} Bundle TV <span class="company-highlight">(Business Accounting Corp).</span> All rights reserved.</span>
           <span>Order New TV &amp; Internet Service · <a href="tel:+18664206110" class="text-reset text-decoration-none">+1 (866) 420-6110</a></span>
         </div>
       </div>

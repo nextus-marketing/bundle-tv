@@ -32,7 +32,7 @@
                 <div>
                   <h3>Who we are</h3>
                   <p class="mb-0">
-                    Bundle TV (bundletv.org) is an authorized retailer for various TV and internet service providers.
+                    Bundle TV (bundletv.org), operated by registered company <span class="company-highlight">Business Accounting Corp</span>, is an authorized retailer for various TV and internet service providers.
                   </p>
                 </div>
 
@@ -91,6 +91,7 @@
                 <div>
                   <h3>Contact</h3>
                   <p class="mb-3">
+                    Registered Company: <span class="company-highlight">Business Accounting Corp</span><br>
                     Website: bundletv.org<br>
                     Email: <a href="mailto:sales@bundletv.org">sales@bundletv.org</a><br>
                     Phone: <a href="tel:+18664206110">+1 (866) 420-6110</a>

@@ -48,6 +48,9 @@
                   <span class="service-icon mx-auto"><i class="bi bi-envelope-fill"></i></span>
                   <h3>Email Us</h3>
                   <p class="mb-2 fw-semibold">Bundle TV · bundletv.org</p>
+                  <p class="mb-2">
+                    Registered Company: <span class="company-highlight">Business Accounting Corp</span>
+                  </p>
                   <p class="mb-0"><a href="mailto:sales@bundletv.org">sales@bundletv.org</a></p>
                 </div>
                 <div class="mt-4">

@@ -5722,5 +5722,11 @@
      }
 }
 
+.company-highlight {
+     color: var(--primary);
+     font-weight: 700;
+}
+
+
 
  

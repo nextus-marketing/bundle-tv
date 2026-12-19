@@ -25,7 +25,7 @@
                 <div>
                   <h3>Introduction</h3>
                   <p class="mb-0">
-                    Bundle TV (bundletv.org) respects your privacy and is committed to protecting the information you share with us.
+                    Bundle TV (bundletv.org), operated by registered company <span class="company-highlight">Business Accounting Corp</span>, respects your privacy and is committed to protecting the information you share with us.
                   </p>
                 </div>
 
@@ -80,6 +80,7 @@
                 <div>
                   <h3>Contact</h3>
                   <p class="mb-3">
+                    Registered Company: <span class="company-highlight">Business Accounting Corp</span><br>
                     Website: bundletv.org<br>
                     Email: <a href="mailto:sales@bundletv.org">sales@bundletv.org</a><br>
                     Phone: <a href="tel:+18664206110">+1 (866) 420-6110</a>
